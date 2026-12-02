@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-01T17:41+05:30",
+  "updated": "2026-12-02T16:46+05:30",
   "sources": [
     {
       "name": "Department of Meteorology",
       "feed": "https://was.meteo.gov.lk/cap/en/rss.xml",
       "ok": true,
-      "items": 0,
-      "notices": 0
+      "items": 2,
+      "notices": 2
     },
     {
       "name": "Sri Lanka Navy",
@@ -23,5 +23,32 @@
       "notices": 0
     }
   ],
-  "notices": []
+  "notices": [
+    {
+      "id": "auto-1b0a140b80",
+      "source": "Department of Meteorology (auto)",
+      "severity": "warn",
+      "title": "Amber Warning (Be Prepared) - Thunderstorms (Today)",
+      "text": "For the land areas: There is an increased likelihood of severe lightning associated with thundershowers at several places in the following areas during the evening or night. Fairly heavy falls above 75 mm are likely at some places. For the sea areas: Strong gusty winds of 60–70 kmph and very rough sea conditions can be expected temporarily during thundershowers in the sea areas. Status: Active. Valid until: 02 December 2026, 11:30 PM.",
+      "areas": [
+        "coastal"
+      ],
+      "date": "2026-12-02",
+      "expires": "2026-12-04",
+      "link": "https://was.meteo.gov.lk/cap/en/2793ee8f1cc44eb58fb61562a2ca0f00.xml"
+    },
+    {
+      "id": "auto-5b829fc8d0",
+      "source": "Department of Meteorology (auto)",
+      "severity": "warn",
+      "title": "Yellow Warning (Be Aware) - Heavy Rain (Today)",
+      "text": "The prevailing showery conditions in the Northern and Eastern areas are expected to continue. Showers or thundershowers will occur at times in the Northern, North-Central and Eastern provinces, and heavy rainfalls about 100 mm are likely at some places. Status: Active. Valid until: 03 December 2026, 10:00 AM.",
+      "areas": [
+        "all"
+      ],
+      "date": "2026-12-02",
+      "expires": "2026-12-04",
+      "link": "https://was.meteo.gov.lk/cap/en/dddeda6f478a42c4ba190b7b3c82d145.xml"
+    }
+  ]
 }
