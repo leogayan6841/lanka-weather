@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-02T16:46+05:30",
+  "updated": "2026-12-03T19:18+05:30",
   "sources": [
     {
       "name": "Department of Meteorology",
-      "feed": "https://was.meteo.gov.lk/cap/en/rss.xml",
+      "feed": "https://was.meteo.gov.lk/cap/si/rss.xml",
       "ok": true,
-      "items": 2,
-      "notices": 2
+      "items": 3,
+      "notices": 3
     },
     {
       "name": "Sri Lanka Navy",
@@ -25,30 +25,43 @@
   ],
   "notices": [
     {
-      "id": "auto-1b0a140b80",
+      "id": "auto-af79eb657c",
       "source": "Department of Meteorology (auto)",
-      "severity": "warn",
-      "title": "Amber Warning (Be Prepared) - Thunderstorms (Today)",
-      "text": "For the land areas: There is an increased likelihood of severe lightning associated with thundershowers at several places in the following areas during the evening or night. Fairly heavy falls above 75 mm are likely at some places. For the sea areas: Strong gusty winds of 60–70 kmph and very rough sea conditions can be expected temporarily during thundershowers in the sea areas. Status: Active. Valid until: 02 December 2026, 11:30 PM.",
-      "areas": [
-        "coastal"
-      ],
-      "date": "2026-12-02",
-      "expires": "2026-12-04",
-      "link": "https://was.meteo.gov.lk/cap/en/2793ee8f1cc44eb58fb61562a2ca0f00.xml"
-    },
-    {
-      "id": "auto-5b829fc8d0",
-      "source": "Department of Meteorology (auto)",
-      "severity": "warn",
-      "title": "Yellow Warning (Be Aware) - Heavy Rain (Today)",
-      "text": "The prevailing showery conditions in the Northern and Eastern areas are expected to continue. Showers or thundershowers will occur at times in the Northern, North-Central and Eastern provinces, and heavy rainfalls about 100 mm are likely at some places. Status: Active. Valid until: 03 December 2026, 10:00 AM.",
+      "severity": "info",
+      "title": "තැඹිලි අනතුරු ඇඟවීම (සූදානම් වන්න) - අධික වර්ෂාව (අනිද්දා)",
+      "text": "ශ්‍රී ලංකාවට ගිනිකොණ දෙසින් පහල වායුගෝලයේ පැවති කැළඹිලි ස්වභාවය, මේ වන විට අඩු පීඩන තත්ත්වයක් දක්වා වර්ධනය වී ඇත. මෙම පද්ධතිය ඉදිරි දින කිහිපයේදී ශ්‍රී ලංකාවේ දකුණු වෙරළට ආසන්නයෙන් බටහිර දෙසට ගමන් කිරීමට හැකියාව පවතී. මේ හේතුවෙන් දිවයිනේ උතුරු, නැගෙනහිර, මධ්‍යම, ඌව සහ දකුණු පළාත්වල දැනට පවතින වැසි තත්ත්වය තවදුරටත් බලාපොරොත්තු වේ. උතුරු, උතුරු-මැද, නැගෙනහිර, මධ්‍යම, ඌව සහ දකුණු පළාත්වල විටින් විට වැසි හෝ ගිගුරුම් සහිත වැසි ඇති වේ. නැගෙනහිර සහ ඌව පළාත්වලත් පොලොන්නරුව, හම්බන්තොට, මාතලේ සහ නුවරඑළිය දිස්ත්‍රික්ක වලත් ඇතැම් ස්ථානවලට මි.මී. 100 ට වැඩි තද වැසි ඇති විය හැක. තත්ත්වය: සක්‍රීය. වලංගු…",
       "areas": [
         "all"
       ],
-      "date": "2026-12-02",
-      "expires": "2026-12-04",
-      "link": "https://was.meteo.gov.lk/cap/en/dddeda6f478a42c4ba190b7b3c82d145.xml"
+      "date": "2026-12-03",
+      "expires": "2026-12-05",
+      "link": "https://was.meteo.gov.lk/cap/si/ca415582def84817a38edf0479d89bb4.xml"
+    },
+    {
+      "id": "auto-b4cc614e25",
+      "source": "Department of Meteorology (auto)",
+      "severity": "info",
+      "title": "තැඹිලි අනතුරු ඇඟවීම (සූදානම් වන්න) - ගිගුරුම් සහිත වැසි (අද)",
+      "text": "ගොඩබිම් ප්‍රදේශ සඳහා: පහත සඳහන් ප්‍රදේශවල සවස් කාලයේ දී හෝ රාත්‍රී කාලයේ දී තැනින් තැන ගිගුරුම් සහිත වැසි සමඟ ප්‍රබල අකුණු ඇතිවීමේ වැඩි හැකියාවක් පවතී. ඇතැම් ස්ථාන වලට මි.මී. 75 ට වැඩි තරමක තද වැසි ඇති විය හැක. මුහුදු ප්‍රදේශ සඳහා: ගිගුරුම් සහිත වැසි ඇති වන විට මුහුදු ප්‍රදේශ වල තාවකාලිකව පැයට කිලෝමීටර් 60-70 ක පමණ තද සුළං සහ ඉතා රළු මුහුදු තත්ත්වයක් ඇති විය හැක. තත්ත්වය: සක්‍රීය. වලංගු වන්නේ (දක්වා): 03 දෙසැම්බර් 2026, 11:00 PM.",
+      "areas": [
+        "all"
+      ],
+      "date": "2026-12-03",
+      "expires": "2026-12-05",
+      "link": "https://was.meteo.gov.lk/cap/si/da4d4247710d4ce7b8db7e45b460e2d9.xml"
+    },
+    {
+      "id": "auto-63a3d93fd1",
+      "source": "Department of Meteorology (auto)",
+      "severity": "info",
+      "title": "තැඹිලි අනතුරු ඇඟවීම (සූදානම් වන්න) - අධික වර්ෂාව (අද)",
+      "text": "උතුරු, උතුරු-මැද, නැගෙනහිර සහ ඌව පළාත්වලත්, මාතලේ, නුවරඑළිය සහ හම්බන්තොට දිස්ත්‍රික්කවලත් විටින් විට වැසි හෝ ගිගුරුම් සහිත වැසි ඇති වේ. මෙම ප්‍රදේශවල ඇතැම් ස්ථානවලට මි.මී. 100 ට වැඩි තද වැසි ඇති විය හැක. තත්ත්වය: සක්‍රීය. වලංගු වන්නේ (දක්වා): 04 දෙසැම්බර් 2026, 10:30 AM.",
+      "areas": [
+        "all"
+      ],
+      "date": "2026-12-03",
+      "expires": "2026-12-05",
+      "link": "https://was.meteo.gov.lk/cap/si/ceb6c3b1206f4f08a077bcd2e907cbf8.xml"
     }
   ]
 }
