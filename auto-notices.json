@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03T19:18+05:30",
+  "updated": "2026-12-04T14:04+05:30",
   "sources": [
     {
       "name": "Department of Meteorology",
-      "feed": "https://was.meteo.gov.lk/cap/si/rss.xml",
-      "ok": true,
-      "items": 3,
-      "notices": 3
+      "feed": null,
+      "ok": false,
+      "items": 0,
+      "notices": 0
     },
     {
       "name": "Sri Lanka Navy",
