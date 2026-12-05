@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-05T05:38+05:30",
+  "updated": "2026-12-05T13:05+05:30",
   "sources": [
     {
       "name": "Department of Meteorology",
       "feed": "https://was.meteo.gov.lk/cap/en/rss.xml",
       "ok": true,
-      "items": 2,
-      "notices": 2
+      "items": 3,
+      "notices": 3
     },
     {
       "name": "Sri Lanka Navy",
@@ -25,7 +25,7 @@
   ],
   "notices": [
     {
-      "id": "auto-5acd6ecca8",
+      "id": "auto-af72cf23f3",
       "source": "Department of Meteorology (auto)",
       "severity": "warn",
       "title": "Amber Warning (Be Prepared) - Heavy Rain (Today)",
@@ -33,25 +33,38 @@
       "areas": [
         "all"
       ],
-      "date": "2026-12-03",
-      "expires": "2026-12-05",
+      "date": "2026-12-05",
+      "expires": "2026-12-07",
       "link": "https://was.meteo.gov.lk/cap/en/ca415582def84817a38edf0479d89bb4.xml"
     },
     {
-      "id": "auto-c539e79b29",
+      "id": "auto-72f962a19a",
+      "source": "Department of Meteorology (auto)",
+      "severity": "warn",
+      "title": "Amber Warning (Be Prepared) - Thunderstorms (Today)",
+      "text": "For the land areas: There is an increased likelihood of severe lightning associated with thundershowers at several places in the following areas during the evening or night. Fairly heavy falls above 75 mm are likely at some places in Western and Sabaragamuwa provinces. For the sea areas: Strong gusty winds of 60–70 kmph and very rough sea conditions can be expected temporarily during thundershowers in the sea areas. Status: Active. Valid until: 05 December 2026, 11:30 PM.",
+      "areas": [
+        "coastal"
+      ],
+      "date": "2026-12-05",
+      "expires": "2026-12-07",
+      "link": "https://was.meteo.gov.lk/cap/en/403b059b88654ae3ba050c79d0756a3c.xml"
+    },
+    {
+      "id": "auto-a20b7c53ff",
       "source": "Department of Meteorology (auto)",
       "severity": "warn",
       "title": "Amber Warning (Be Prepared) - Heavy Rain (Today)",
-      "text": "The low-pressure area in the lower atmosphere, located to the southeast of Sri Lanka, is expected to move westwards close to the southern coast of Sri Lanka during the next few days. Showers or thundershowers will occur at times in Northern, North-central, Eastern, Central, Uva and Southern Provinces. Heavy falls above 100 mm are likely at some places in Eastern and Uva provinces and in Polonnaruwa, Hambantota, Matale and Nuwara-Eliya districts. Status: Active. Valid until: 05 December 2026, 10:30 AM.",
+      "text": "The low-pressure area in the lower atmosphere, located to the southeast of Sri Lanka, is expected to move westwards close to the southern coast of Sri Lanka during the next few days. Showers or thundershowers will occur at times in Northern, North-central, Eastern, Central, Uva and Southern Provinces. Heavy falls above 100 mm are likely at some places in Eastern and Uva provinces and in Polonnaruwa, Hambantota, Matale and Nuwara-Eliya districts. Status: Active. Valid until: 06 December 2026, 10:30 AM.",
       "areas": [
         "hambantota",
         "matale",
         "nuwara-eliya",
         "polonnaruwa"
       ],
-      "date": "2026-12-04",
-      "expires": "2026-12-06",
-      "link": "https://was.meteo.gov.lk/cap/en/d73488364bc946d1b4a7b8a327e90986.xml"
+      "date": "2026-12-05",
+      "expires": "2026-12-07",
+      "link": "https://was.meteo.gov.lk/cap/en/ce0bd81395aa4b55b64e01027c1c27d7.xml"
     }
   ]
 }
