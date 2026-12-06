@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-06T09:22+05:30",
+  "updated": "2026-12-06T18:48+05:30",
   "sources": [
     {
       "name": "Department of Meteorology",
-      "feed": "https://was.meteo.gov.lk/cap/si/rss.xml",
+      "feed": "https://was.meteo.gov.lk/cap/en/rss.xml",
       "ok": true,
       "items": 2,
       "notices": 2
@@ -25,30 +25,31 @@
   ],
   "notices": [
     {
-      "id": "auto-06e1f1c738",
+      "id": "auto-ed292b4211",
       "source": "Department of Meteorology (auto)",
-      "severity": "info",
-      "title": "තැඹිලි අනතුරු ඇඟවීම (සූදානම් වන්න) - අධික වර්ෂාව (අද)",
-      "text": "ශ්‍රී ලංකාවට ගිනිකොණ දෙසින් පහල වායුගෝලයේ පැවති කැළඹිලි ස්වභාවය, මේ වන විට අඩු පීඩන තත්ත්වයක් දක්වා වර්ධනය වී ඇත. මෙම පද්ධතිය ඉදිරි දින කිහිපයේදී ශ්‍රී ලංකාවේ දකුණු වෙරළට ආසන්නයෙන් බටහිර දෙසට ගමන් කිරීමට හැකියාව පවතී. මේ හේතුවෙන් දිවයිනේ උතුරු, නැගෙනහිර, මධ්‍යම, ඌව සහ දකුණු පළාත්වල දැනට පවතින වැසි තත්ත්වය තවදුරටත් බලාපොරොත්තු වේ. උතුරු, උතුරු-මැද, නැගෙනහිර, මධ්‍යම, ඌව සහ දකුණු පළාත්වල විටින් විට වැසි හෝ ගිගුරුම් සහිත වැසි ඇති වේ. නැගෙනහිර සහ ඌව පළාත්වලත් පොලොන්නරුව, හම්බන්තොට, මාතලේ සහ නුවරඑළිය දිස්ත්‍රික්ක වලත් ඇතැම් ස්ථානවලට මි.මී. 100 ට වැඩි තද වැසි ඇති විය හැක. තත්ත්වය: සක්‍රීය. වලංගු…",
+      "severity": "warn",
+      "title": "Amber Warning (Be Prepared) - Thunderstorms (Today)",
+      "text": "For the land areas: There is an increased likelihood of severe lightning associated with thundershowers at several places in the following areas during the evening or night. For the sea areas: Strong gusty winds of 60–70 kmph and very rough sea conditions can be expected temporarily during thundershowers in the sea areas. Status: Active. Valid until: 06 December 2026, 11:00 PM.",
       "areas": [
-        "all"
+        "coastal"
       ],
-      "date": "2026-12-05",
-      "expires": "2026-12-07",
-      "link": "https://was.meteo.gov.lk/cap/si/ca415582def84817a38edf0479d89bb4.xml"
+      "date": "2026-12-06",
+      "expires": "2026-12-08",
+      "link": "https://was.meteo.gov.lk/cap/en/0ad86e8faf704e6cb343ad2df6a3758c.xml"
     },
     {
-      "id": "auto-36b0114cfb",
+      "id": "auto-066d4bd509",
       "source": "Department of Meteorology (auto)",
-      "severity": "info",
-      "title": "තැඹිලි අනතුරු ඇඟවීම (සූදානම් වන්න) - අධික වර්ෂාව (අද)",
-      "text": "ශ්‍රී ලංකාවට ගිනිකොණ දෙසින් පහල වායුගෝලයේ පවතින අඩු පීඩන කලාපය, ඉදිරි දින කිහිපයේදී ශ්‍රී ලංකාවේ දකුණු වෙරළට ආසන්නයෙන් බටහිර දෙසට ගමන් කරනු ඇතැයි අපේක්ෂා කෙරේ. උතුරු, උතුරු-මැද, නැගෙනහිර, මධ්‍යම, ඌව සහ දකුණු පළාත්වල විටින් විට වැසි හෝ ගිගුරුම් සහිත වැසි ඇති වේ. නැගෙනහිර සහ ඌව පළාත්වලත් පොලොන්නරුව, හම්බන්තොට, මාතලේ සහ නුවරඑළිය දිස්ත්‍රික්ක වලත් ඇතැම් ස්ථානවලට මි.මී. 100 ට වැඩි තද වැසි ඇති විය හැක. තත්ත්වය: සක්‍රීය. වලංගු වන්නේ (දක්වා): 06 දෙසැම්බර් 2026, 10:30 AM.",
+      "severity": "warn",
+      "title": "Amber Warning (Be Prepared) - Heavy Rain (Today)",
+      "text": "The Northeast monsoon condition has established over the island. The low-pressure area in the southeast of Sri Lanka still persists, and it is expected to move westward slowly, passing close to the southern coast of Sri Lanka. Showers or thundershowers will occur at times in Eastern, Central and Uva Provinces and in Hambantota and Polonnaruwa districts. Heavy falls about 100 mm are likely at some places in the above areas. Status: Active. Valid until: 07 December 2026, 11:00 AM.",
       "areas": [
-        "all"
+        "hambantota",
+        "polonnaruwa"
       ],
-      "date": "2026-12-05",
-      "expires": "2026-12-07",
-      "link": "https://was.meteo.gov.lk/cap/si/ce0bd81395aa4b55b64e01027c1c27d7.xml"
+      "date": "2026-12-06",
+      "expires": "2026-12-08",
+      "link": "https://was.meteo.gov.lk/cap/en/8b6c23c4b98b43059851fdb16328ed86.xml"
     }
   ]
 }
