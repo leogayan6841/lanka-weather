@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:25+05:30",
+  "updated": "2026-12-08T19:43+05:30",
   "sources": [
     {
       "name": "Department of Meteorology",
@@ -25,18 +25,17 @@
   ],
   "notices": [
     {
-      "id": "auto-c18a5e1d85",
+      "id": "auto-56639dcaac",
       "source": "Department of Meteorology (auto)",
       "severity": "warn",
       "title": "Amber Warning (Be Prepared) - Heavy Rain (Today)",
-      "text": "The low-pressure area in the southeast of Sri Lanka, intensified into a Depression and lay centered near Latitude 4.4°N and Longitude 83.2°E, about 300km southeast of Hambantota. It is very likely to move west-southwestwards passing close to the southern coast of Sri Lanka and intensify further during next 24 hours. Showers or thundershowers will occur at times in Eastern, Central and Uva Provinces and in Hambantota and Polonnaruwa districts. Heavy falls about 100 mm are likely at some places in the above areas. Status: Active. Valid until: 08 December 2026, 12:30 PM.",
+      "text": "The Depression area in the southeast of Sri Lanka, intensified into a Deep Depression and lay centered near Latitude 3.5°N and Longitude 82.2°E, about 310km southeast of Hambantota. It is very likely to move west-southwestwards, passing close to the southern coast of Sri Lanka and intensify further into a Cyclonic Storm tomorrow, the 9th December, 2026. Showers or thundershowers will occur at times in Eastern, Central, North-Central, Southern and Uva Provinces . Heavy falls of about 100 mm are likely at some places in the above areas. Status: Active. Valid until: 09 December 2026, 12:00 PM.",
       "areas": [
-        "hambantota",
-        "polonnaruwa"
+        "hambantota"
       ],
-      "date": "2026-12-07",
-      "expires": "2026-12-09",
-      "link": "https://was.meteo.gov.lk/cap/en/7ee260411e9e45aaa1748f9e712c4734.xml"
+      "date": "2026-12-08",
+      "expires": "2026-12-10",
+      "link": "https://was.meteo.gov.lk/cap/en/b9b17b2bf21442f0bd0f9bfd7b699a8f.xml"
     }
   ]
 }
