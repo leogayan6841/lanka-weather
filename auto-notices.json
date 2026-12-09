@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T06:26+05:30",
+  "updated": "2026-12-09T18:09+05:30",
   "sources": [
     {
       "name": "Department of Meteorology",
@@ -25,17 +25,20 @@
   ],
   "notices": [
     {
-      "id": "auto-56639dcaac",
+      "id": "auto-001a89e006",
       "source": "Department of Meteorology (auto)",
       "severity": "warn",
       "title": "Amber Warning (Be Prepared) - Heavy Rain (Today)",
-      "text": "The Depression area in the southeast of Sri Lanka, intensified into a Deep Depression and lay centered near Latitude 3.5°N and Longitude 82.2°E, about 310km southeast of Hambantota. It is very likely to move west-southwestwards, passing close to the southern coast of Sri Lanka and intensify further into a Cyclonic Storm tomorrow, the 9th December, 2026. Showers or thundershowers will occur at times in Eastern, Central, North-Central, Southern and Uva Provinces . Heavy falls of about 100 mm are likely at some places in the above areas. Status: Active. Valid until: 09 December 2026, 12:00 PM.",
+      "text": "The Cyclonic Storm “Kaani” over Southwest Bay of Bengal and Southeast Arabian sea to the south of Sri Lanka, was lay centred near latitude 2.8°N and longitude 78.8°E at around 08.30 a.m. on 09 December 2026, about 450 km south-southwest of Hambantota (Sri Lanka). This system is very likely to move west-southwestwards, passing at some distance off the southern coast of Sri Lanka and intensify further into a Severe Cyclonic Storm by 9th December, 2026. Showers or thundershowers will occur at times in Central, Uva and Southern provinces and in Polonnaruwa, Ampara and Batticaloa districts. Heavy…",
       "areas": [
-        "hambantota"
+        "ampara",
+        "batticaloa",
+        "hambantota",
+        "polonnaruwa"
       ],
-      "date": "2026-12-08",
-      "expires": "2026-12-10",
-      "link": "https://was.meteo.gov.lk/cap/en/b9b17b2bf21442f0bd0f9bfd7b699a8f.xml"
+      "date": "2026-12-09",
+      "expires": "2026-12-11",
+      "link": "https://was.meteo.gov.lk/cap/en/2b30d26e190f4c0b9379ac7389fc269b.xml"
     }
   ]
 }
