@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:49+05:30",
+  "updated": "2026-12-20T14:12+05:30",
   "sources": [
     {
       "name": "Department of Meteorology",
@@ -25,20 +25,18 @@
   ],
   "notices": [
     {
-      "id": "auto-99bfc951e9",
+      "id": "auto-cf017acdc1",
       "source": "Department of Meteorology (auto)",
       "severity": "warn",
-      "title": "Yellow Warning (Be Aware) - Heavy Rain (Today)",
-      "text": "The low-pressure area located to the southeast of Sri Lanka is currently centred approximately 500 km southeast of Hambantota. Under the influence of this system, fairly heavy rainfall of about (75–100) mm is likely at some places in the Uva and Central Provinces and in the Batticaloa, Ampara, Polonnaruwa and Hambantota districts. Status: Active. Valid until: 20 December 2026, 10:30 AM.",
+      "title": "Amber Warning (Be Prepared) - Heavy Rain (Today)",
+      "text": "The low-pressure area located over the Southwest Bay of Bengal, was centered approximately 300 km southeast to Hambantota as of today 20th December at 05.30 a.m. The system is expected to move west- northwestwards, parallel to the southern coast of Sri Lanka, and intensify into a depression over southwest Bay of Bengal during next 24 hours. Due to the influence of this system, cloudy skies are expected over most parts of the island. The prevailing showery conditions are expected to continue further in the Eastern, Central, Uva and Southern provinces and in Polonnaruwa district. Status:…",
       "areas": [
-        "ampara",
-        "batticaloa",
         "hambantota",
         "polonnaruwa"
       ],
-      "date": "2026-12-19",
-      "expires": "2026-12-21",
-      "link": "https://was.meteo.gov.lk/cap/en/c52d8a7b01cd4444933367e256ab2d53.xml"
+      "date": "2026-12-20",
+      "expires": "2026-12-22",
+      "link": "https://was.meteo.gov.lk/cap/en/e7b2dabd41324d5c93d7ff25bd8e95c2.xml"
     }
   ]
 }
