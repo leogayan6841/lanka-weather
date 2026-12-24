@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-24T21:53+05:30",
+  "updated": "2026-12-25T02:58+05:30",
   "sources": [
     {
       "name": "Department of Meteorology",
       "feed": "https://was.meteo.gov.lk/cap/en/rss.xml",
       "ok": true,
-      "items": 1,
-      "notices": 1
+      "items": 0,
+      "notices": 0
     },
     {
       "name": "Sri Lanka Navy",
@@ -23,19 +23,5 @@
       "notices": 0
     }
   ],
-  "notices": [
-    {
-      "id": "auto-48c034c11b",
-      "source": "Department of Meteorology (auto)",
-      "severity": "warn",
-      "title": "Amber Warning (Be Prepared) - Thunderstorms (Today)",
-      "text": "For the land areas: There is an increased likelihood of severe lightning associated with thundershowers in several places in the following areas during the evening or night. Fairly heavy falls of about 75 mm are likely at some places in those areas. For the sea areas: Strong gusty winds of 60–70 kmph and very rough sea conditions can be expected temporarily during thundershowers in the sea areas. Status: Active. Valid until: 24 December 2026, 11:59 PM.",
-      "areas": [
-        "coastal"
-      ],
-      "date": "2026-12-24",
-      "expires": "2026-12-26",
-      "link": "https://was.meteo.gov.lk/cap/en/e76d7a933bf74ac297bb929545f4d7c6.xml"
-    }
-  ]
+  "notices": []
 }
